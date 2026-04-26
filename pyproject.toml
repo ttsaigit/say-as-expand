@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "say-as-expand"
+version = "0.1.0"
+description = "SSML <say-as> tag expansion to natural-language text. Drop-in preprocessing for any TTS pipeline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "TTS.ai", email = "hello@tts.ai" }
+]
+keywords = ["ssml", "tts", "text-to-speech", "say-as", "preprocessing", "speech-synthesis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+multilang = ["num2words>=0.5.13"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://tts.ai"
+Repository = "https://github.com/ttsaigit/say-as-expand"
+Issues = "https://github.com/ttsaigit/say-as-expand/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["say_as_expand*"]
+exclude = ["tests*"]
